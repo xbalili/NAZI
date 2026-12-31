@@ -39,16 +39,16 @@ const NESHAN_SERVICE_KEY="service.4139f731d6f34d2f909386f0fb1d95fd"; // کلید
 </head>
 <body>
 <main class="wrap">
-<header class="hero"><div class="bow">🎀</div><h1>یه روز قشنگ با نازی</h1><p>بیا یه روزو برنامه بریزیم خوشگله😜 🌼</p></header>
+<header class="hero"><div class="bow">🎀</div><h1>یه روز قشنگ با نازی</h1><p>بیا یه روزو برنامه بریزیم خوشگلترین دختر دنیا😜 🌼</p></header>
 <form class="card" id="planForm">
 <div class="intro">اهای نازی، <strong>کوج بریم</strong><br>این فرم رو پر کن تا بفهمیم کوج بریم 🌷</div>
 <section class="section"><h2>🎀 کی؟</h2><div class="two"><div class="field"><label>چه روزی همدیگه رو ببینیم؟</label><button type="button" class="pick" id="dayBtn" aria-expanded="false">📅 انتخاب تاریخ</button><input type="hidden" id="day" name="day"><div class="cal" id="cal" hidden></div></div>
 <div class="field"><label>چه ساعتی؟</label><div class="clock"><select id="hh" aria-label="ساعت"></select><b>:</b><select id="mm" aria-label="دقیقه"></select></div><input type="hidden" id="time" name="time"></div></div></section>
-<section class="section"><h2>🎀 کوج بریم؟</h2><div class="field"><label for="place">اسم مکان یا آدرس</label><input id="place" name="place" placeholder="مثلاً یه کافه‌ یا چمیدونم اه پارکی چیزی..."></div><div class="field"><label for="q">محل رو روی نقشه نشون بده</label><div class="search"><input id="q" placeholder="اسم مکان رو جست‌وجو کن"><button type="button" class="mini" id="find">جست‌وجو</button></div><div id="hits"></div><div id="mapBox"></div><div class="mapnote" id="picked" aria-live="polite">هنوز نقطه‌ای انتخاب نشده.</div><button type="button" class="mini" id="clearLoc" hidden>حذف نشانگر</button></div></section>
-<section class="section"><h2>🎀 چی بلنبونیم؟</h2><textarea name="food" placeholder="غذا، نوشیدنی، الکل، سیگار، گل، هروئین، حشیش و...! 🍰"></textarea></section>
+<section class="section"><h2>🎀 کوج بریم؟</h2><div class="field"><label for="place">اسم مکان یا آدرس</label><input id="place" name="place" placeholder="مثلاً زورخونه بریم..."></div><div class="field"><label for="q">محل رو روی نقشه نشون بده</label><div class="search"><input id="q" placeholder="اسم مکان رو جست‌وجو کن"><button type="button" class="mini" id="find">جست‌وجو</button></div><div id="hits"></div><div id="mapBox"></div><div class="mapnote" id="picked" aria-live="polite">هنوز نقطه‌ای انتخاب نشده.</div><button type="button" class="mini" id="clearLoc" hidden>حذف نشانگر</button></div></section>
+<section class="section"><h2>🎀 چی بلنبونیم؟</h2><textarea name="food" placeholder="غذا، نوشیدنی، الکل، سیگار، گل، هروئین، کوبص و...! 🍰"></textarea></section>
 <section class="section"><h2>🎀 کمد لباس</h2>
 <div class="closet">
-  <div class="closet-head"><strong>کمد کوچول موچول</strong><small>برای هر دومون جداگانه ست انتخاب کن 🎀</small></div>
+  <div class="closet-head"><strong>کمد مخصوص شومبولکا</strong><small>برای هر دومون جداگانه ست انتخاب کن 🎀</small></div>
   <div class="tabs" role="tablist" aria-label="انتخاب شخص">
     <button type="button" class="tab active" data-person="asal">استایل نازی 🌷</button>
     <button type="button" class="tab" data-person="kasra">استایل کسرا 🧸</button>
@@ -78,11 +78,11 @@ const NESHAN_SERVICE_KEY="service.4139f731d6f34d2f909386f0fb1d95fd"; // کلید
   </div>
   <div class="field" style="margin-top:17px"><label for="accessories">اکسسوری و توضیحات لباس</label><textarea id="accessories" name="accessories" placeholder="مثلاً کتونی سفید، کیف، ساعت، پاپیون یا هر ایده‌ی دیگه..."></textarea></div>
 </div></section>
-<section class="section"><h2>🎀 قراره چیکار کنیم؟</h2><textarea name="activities" placeholder="قدم بزنیم؟ فیلم ببینیم؟ بریم خرید؟ یا یه ماجراجویی کوچولو؟"></textarea></section>
+<section class="section"><h2>🎀 قراره چه گوهی بخوریم؟</h2><textarea name="activities" placeholder="قدم بزنیم؟ فیلم ببینیم؟ بریم خرید؟ یا یه ماجراجویی کوچولو؟"></textarea></section>
 <section class="section"><h2>🎀 حرف آخر</h2><textarea name="note" placeholder="هر پیشنهاد یا نکته‌ای داری بنویس ✏️"></textarea></section>
 <button class="submit" type="submit">برنامه‌مون رو ثبت کن 🎀</button>
 <div class="result" id="result" aria-live="polite"><h3 id="status"></h3></div>
-</form><div class="foot">با کلی پاپیون، برای یه روز دوستانه 🎀</div>
+</form><div class="foot"> سی و هشت هگزابیلیون دوستتدارم🎀</div>
 </main>
 <script>
 const wardrobe={
